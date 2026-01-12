@@ -41,25 +41,65 @@ For the **Canadian General Social Survey on Giving, Volunteering, and Participat
 ## Part A - Survey Design: 
 
 The number of your chosen topic: `#`
+# 3
 
 Describe the purpose of your survey:
 ```
-write your answer here...
+The purpose of my survey is to examine how music taste changes across biological age groups in human over the course of life specifically the survey aims to understand how AGE relates to the perceptions of music and the weather individual reporting changes in their preferences as the age longitudally. 
 ```
 
 Describe your target population, sampling frame, sampling units, and observational units:
 ```
-write your answer here...
+- the target population: adults aged 18 and above living in Canada. 
+- the sampling frame: university mailing lists, community social media groups, and online research participation platforms (SONA) accessible to Canadian residents. 
+- the sampling units: individual. 
+- the observational units: individual survey responses, each representing one person’s music preferences.
+- the overall sampling strategy: convenience sample with stratification by age group to ensure coverage across different age ranges.
 ```
 
 Your 5-10 question survey:
 ```
 1. write your question here...
+What is your age?
+____________
+
 2. write your question here...
+How often do you listen to music?
+☐ Daily 
+☐ Several times a week 
+☐ Weekly 
+☐ Less than weekly 
+☐ Rarely
+
 3. write your question here...
+Which music genres do you listen to most often? (Select up to three)
+☐ Pop
+☐ Rock 
+☐ Hip-hop/Rap 
+☐ Electronic 
+☐ Classical 
+☐ Jazz 
+☐ Country 
+☐ Other
+
 4. write your question here...
+How would you rate today’s music compared to the music you liked when you were 10-years younger?
+☐ Much better 
+☐ Somewhat better 
+☐ About the same 
+☐ Somewhat worse 
+☐ Much worse
+
 5. write your question here...
+Do you feel that your music taste changed over your lifetime?
+☐ Yes 
+☐ No 
+☐ Not sure
+
 6. write your question here... (optional)
+At what age do you feel your music taste became relatively stable, if at all?
+____________
+
 7. write your question here... (optional)
 8. write your question here... (optional)
 9. write your question here... (optional)
@@ -71,7 +111,32 @@ Your 5-10 question survey:
 Identify and describe survey features:
 
 ```
-write your answer here
+1. Sample type: Stratified random sample.
+
+2. Sample size: ~ 24,000 respondents.
+
+3. Target population: Canadians aged 15 and above living, excluding full-time residents of institutions.
+
+4. Sampling frame: household sampling derived from the Labour Force Survey.
+
+5. Survey mode(s): computer-assisted telephone interviewing (CATI) and computer-assisted personal interviewing (CAPI).
+
+6. Timeline: between August 2018 and December 2018.
+
+7. Response rate: 52%.
+
+8. Weights: Survey weights are provided to adjust for unequal probabilities of selection and non-response
+
+9. Data processing: Responses were coded, validated, and processed using standardized procedures.
+
+10. Cleaning, imputation, etc: Missing or inconsistent responses were addressed using imputation methods.
+
+11. Sources of error: Sampling error, non-response error, measurement error.
+
+12. Limitations, known biases, etc: Excludes institutionalized populations and residents of territories
+
+13. Documentation and sources:
+https://www23.statcan.gc.ca/imdb/p2SV.pl?Function=getSurvey&SDDS=4504
 ```
 
 ## Rubric
